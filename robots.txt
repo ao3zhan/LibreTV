@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://libre-tv.cn/sitemap.xml
